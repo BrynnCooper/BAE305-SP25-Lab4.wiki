@@ -6,12 +6,14 @@ Elizabeth’s and Brynns Lab 1 Report
 * Date Submitted: 2/24/2025
 
 # Summary
-Lab goal; summary of work performed; summary of outcome
-The goal of this lab is to learn ... and ... . We measured ..., ..., using ..., ..., and .... Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+
+The goal of this lab is to learn how to use operational amplifiers and construct basic amplifiers and signal conditioning circuits. We built inverting amplifying circuits, low moderate, high gain circuits, and a voltage following by measuring the characteristics of circuits. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
-4 Resistors, 4 Capacitors
+1. 9 Resistors
+2. 2 Capacitors
+3. LM741 Op Amp
+4. Trimmer Potentiometer
 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
@@ -36,7 +38,7 @@ Or perhaps a nicer smaller, centered image like this (using html):
 1. Fluke 87 V DMM
 2. Oscilloscope Tektronix TS2012
 3. Function Generator
-4. Power Supply
+4. 2 DC Power Supplies
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
