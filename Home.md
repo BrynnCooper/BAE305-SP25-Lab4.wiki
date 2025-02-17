@@ -1,8 +1,9 @@
 # BAE305-SP25-Lab1
 Elizabeth’s and Brynns Lab 1 Report
 # Laboratory Report for Lab 1 of BAE305 Spring 2024
-# Lab 1 – Well-Equipped
-* By: Carlos Jarro and Anna Conda
+# Lab 4 – Operational Amplifiers
+* By: Brynn Cooper and Elizabeth Frericks
+* Date Submitted: 2/24/2025
 
 # Summary
 Lab goal; summary of work performed; summary of outcome
