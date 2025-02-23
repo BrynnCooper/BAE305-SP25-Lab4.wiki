@@ -86,6 +86,8 @@ This section deals with the method for obtaining your results. Make sure to be c
 4. The results obtained for step 1.4 of this lab are shown in the table below.
 
 **Inverting Op Amp Vin Vs. Vout Graph**
+![image](https://github.com/user-attachments/assets/a525cfbd-1291-4032-99b5-b9c643a318d7)
+
 
 5. The results obtained for step 1.5 of this lab are shown in the table below.
 
