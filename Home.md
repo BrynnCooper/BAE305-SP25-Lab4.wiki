@@ -138,11 +138,11 @@ This section deals with the method for obtaining your results. Make sure to be c
 
 **a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
 
-The voltage gain was about half of what was expected. The theoretical gain was 1500V, but our measured gain was 860V, proving that the performance is much less than expected. 
+Theoretical Gain is equal to Vo / Vi or R2/R1 in our case. The theoretical gain of Figure 3 is 330000/8200 = 40.24 V compared to the actual gain of 36.54 V. The theoretical gain of Figure 4 is 1.5M/1000 = 1500 V compared to the actual gain of 860 V. The voltage gain was about the same for the Moderate Gain Op Amp circuit but about half of what was expected in the High Gain Op-Amp circuit. The theoretical gain was 1500V, but our measured gain was 860V, proving that the performance was much less than expected. 
 
 **b. Comment on the limits of op-amp circuits with respect to maximum output voltage.**
 
-Since the resistor is 1.5 M, it's very inaccurate on the o-scope and therefore gives off an inaccurate answer. 
+Since the resistor is 1.5 M, it's very inaccurate on the o-scope and therefore gives off an inaccurate answer. This explains why the theoretical gain didn't match the actual gain with the higher resistor.
 
 **c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
 
