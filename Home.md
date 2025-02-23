@@ -44,7 +44,8 @@ This section deals with the method for obtaining your results. Make sure to be c
 
 
 # Test Results
-The results obtained for step 1.1 of this lab are shown in the table below.
+
+1. The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
 |Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
@@ -89,6 +90,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 5. The results obtained for step 1.5 of this lab are shown in the table below.
 
 **Moderate Gain Op Amp Table**
+|Measurement|Voltage (V)|
 |----------|----------|
 |Peak Amplitude of Blue Line |19 V|
 |Peak Amplitude of Yellow Line|0.52 V|
@@ -97,6 +99,7 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 6. The results obtained for step 1.6 of this lab are shown in the table below.
 
 **High Gain Op Amp Table**
+|Measurement|Voltage (V)|
 |----------|----------|
 |Peak Amplitude of Blue Line |17.20 V|
 |Peak Amplitude of Yellow Line|0.02 V|
@@ -104,9 +107,9 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Part 2- Op Amps and Frequency Response**
 
-7. The results obtained for step 1.6 of this lab are shown in the table below.
+7. The results obtained for step 1.7 of this lab are shown in the table below.
 
-** Voltage Follower Op Amp Vo vs. Vi Table**
+**Voltage Follower Op Amp Vo vs. Vi Table**
 
 
 
@@ -114,13 +117,29 @@ The results obtained for step 1.1 of this lab are shown in the table below.
 
 
 # Discussion
-Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
 
-We were able to measure all the resistors and found out that only R5's value was not whithin the tolerance as shown in table X
+**Part 1- Limits of Op Amps**
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+**a. Compare the performance of each amplifier circuit to its expected theoretical performance with regard to gain.**
 
-Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+The voltage gain was about half of what was expected. The theoretical gain was 1500V, but our measured gain was 860V, proving that the performance is much less than expected. 
+
+**b. Comment on the limits of op-amp circuits with respect to maximum output voltage.**
+
+Since the resistor is 1.5 M, it's very inaccurate on the o-scope and therefore gives off an inaccurate answer. 
+
+**c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
+
+Yes, the op-amps are symmetric. The positive voltage is equal to the negative voltage performance with the inverting and non-inverting.
+
+**Part 2- Op Amps and Frequency Response**
+
+**c. Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.**
+
+The integrating circuit did not work but the differentiating one did. We know that the differentiating one worked because certain functions' derivatives were shown on the o-scope. For example, when the o-scope line was a triangle, the other line was a square which is the derivative. In the same fashion, when the line was a square the derivative was an impulse function, and when the line was a sine graph, the derivative was cosine.
+
+
+Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
 
 # Conclusion
 Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
