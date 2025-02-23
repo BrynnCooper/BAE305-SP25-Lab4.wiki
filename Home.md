@@ -16,19 +16,33 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 4. Trimmer Potentiometer
 
 # Assembly Procedures
-Provide basic summary of steps performed in lab (**Do not copy and paste from lab assignment.**) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
-
-1. What *YOU* did. How *YOU* did it.
-2. We solder the resistors to a solder bread board.
-- We set the temperature of the soldering iron to 700 &deg;C.
-- We tinned the soldering iron.
-- We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
 1. Measure the actual value of each resistor and capacitor by putting the DMM red and black wire on either side of the resistor on the Ohm or Farad settings as appropriate.
 
-2. 
+**Part 1- Limits of Op-Amps**
 
+2. Create an inverting op-amp circuit as shown below in Figure 2.
+![image](https://github.com/user-attachments/assets/883e1c83-4876-4ff3-9e97-587ac2562829)
+
+3. Create a moderate gain op-amp circuit as shown below in Figure 3. Set the function generator to 100mV and 2kHz and connect it to Vi. 
+
+![image](https://github.com/user-attachments/assets/3bda8540-45b3-48fe-9960-d5fbcb392809)
+
+4. Create a high-gain op-amp circuit as shown below in Figure 4. Set the function generator to 10mV and 2kHz.
+
+![image](https://github.com/user-attachments/assets/54054544-c0a1-42f4-b7c5-74cff4f346d0)
+
+**Part 2- Op Amps and Frequency Response**
+
+5. Create a Voltage Follower Op-Amp Circuit as seen below in Figure 5. Set the function generator to 1V amplitude and 2 kHz frequency.
+
+![image](https://github.com/user-attachments/assets/aa14099e-c2e9-4e81-8719-d2fc7276ddfb)
+
+6. Create an Integration Op-Amp Circuit as seen below in Figure 6. 
+![image](https://github.com/user-attachments/assets/42bbbfcb-05c6-4bce-b636-ae3852605d91)
+
+7. Create a Differentiating Op-Amp Circuit as seen below in Figure 7. 
+![image](https://github.com/user-attachments/assets/5f2161cb-104f-4947-8e25-52721b3e882d)
 
 
 # Test Equipment
