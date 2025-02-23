@@ -1,5 +1,5 @@
 # BAE305-SP25-Lab4
-Elizabeth’s and Brynns Lab 4 Report
+Elizabeth’s and Brynn's Lab 4 Report
 # Laboratory Report for Lab 4 of BAE305 Spring 2024
 # Lab 4 – Operational Amplifiers
 * By: Brynn Cooper and Elizabeth Frericks
@@ -25,13 +25,10 @@ You must include Schematics, Engineering Drawings, and Programming if appropriat
 - We tinned the soldering iron.
 - We made contact of the soldering iron, the component to be soldered, and some solder. Below is a picture.
 
-![A test image](https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg)
+1. Measure the actual value of each resistor and capacitor by putting the DMM red and black wire on either side of the resistor on the Ohm or Farad settings as appropriate.
 
-Or perhaps a nicer smaller, centered image like this (using html):
+2. 
 
-<p align="center">
-  <img src=https://github.com/cjarro-uky/BAE305-SP24-Lab1/blob/main/20240110_100436.jpg width=50%>
-</p>
 
 
 # Test Equipment
@@ -45,49 +42,76 @@ This section deals with the method for obtaining your results. Make sure to be c
 * To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
 * To measure the capacitance of the capacitor we used the DMM in mode X.
 
-If your lab requires code then this sections should be the one that describes the code. Like this:
-```c++
-void recvWithEndMarker() {
-    static byte ndx = 0;
-    char endMarker = '\n';
-    char rc;
-    
-    while (mySerial.available() > 0 && newData == false) {
-        rc = mySerial.read();
 
-        if (rc != endMarker) {
-            receivedChars[ndx] = rc;
-            ndx++;
-            if (ndx >= numChars) {
-                ndx = numChars - 1;
-            }
-        }
-        else {
-            receivedChars[ndx] = '\0'; // terminate the string
-            ndx = 0;
-            newData = true;
-        }
-    }
-}
-```
 # Test Results
 The results obtained for step 1.1 of this lab are shown in the table below.
 
 **Resistor Values Table**
 |Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
 |----------|----------|----------|
-|100K|99.89K|Yes|
-|21|45|No|
-   
+|1K|0.984K|Yes|
+|4.7K|4.624K|Yes|
+|8.2K|8.15K|Yes|
+|22K|21.66K|Yes|
+|68K|66.9K|Yes|
+|68K|66.6K|Yes|
+|220K|218.9K|Yes|
+|330K|327.2K|Yes|
+|1.5M|1.502M|Yes|
+  
 2. The results obtained for step 1.2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
-|Expected Value (&mu;F)|Measured Value (&mu;F)|Within Tolerance|
+|Expected Value (nF)|Measured Value (nF)|Within Tolerance|
 |----------|----------|----------|
-|1|1.05|Yes|
-|0.0002|0.032|No|
+|1|0.98|Yes|
+|100|95.8|Yes|
 
-3. The code we wrote had several bugs but with some help we made it work. The values displayed for the sensor measurement were XX.XX for a physical distance of XX.XX
+3. The results obtained for step 1.3 of this lab are shown in the table below.
+
+**Inverting Op Amp Vin Vs. Vout Table**
+|Vin (V)|Vout (V)|
+|----------|----------|
+|-15|14.24|
+|-14|14.09|
+|-12|12.09|
+|-5|5.063|
+|0|0.026|
+|5|-5.012|
+|12|-12.10|
+|14|-12.91|
+|15|-12.92|
+
+4. The results obtained for step 1.4 of this lab are shown in the table below.
+
+**Inverting Op Amp Vin Vs. Vout Graph**
+
+5. The results obtained for step 1.5 of this lab are shown in the table below.
+
+**Moderate Gain Op Amp Table**
+|----------|----------|
+|Peak Amplitude of Blue Line |19 V|
+|Peak Amplitude of Yellow Line|0.52 V|
+|Gain|36.54 V|
+
+6. The results obtained for step 1.6 of this lab are shown in the table below.
+
+**High Gain Op Amp Table**
+|----------|----------|
+|Peak Amplitude of Blue Line |17.20 V|
+|Peak Amplitude of Yellow Line|0.02 V|
+|Gain|860 V|
+
+**Part 2- Op Amps and Frequency Response**
+
+7. The results obtained for step 1.6 of this lab are shown in the table below.
+
+** Voltage Follower Op Amp Vo vs. Vi Table**
+
+
+
+8. The results obtained for step 1.8 of this lab, Part 2- Step 1: Collect Vo vs. Vi data of a Voltage Follower Op Amp Circuit, were not able to be completed as Dr. Sanabria and our group could not figure out what was wrong with the circuit and could not get results.
+
 
 # Discussion
 Answer every the lab questions in this section. You should do it within a written paragraph like the next one.
