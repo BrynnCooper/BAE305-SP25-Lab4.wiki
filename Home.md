@@ -23,13 +23,28 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 ![image](https://github.com/user-attachments/assets/883e1c83-4876-4ff3-9e97-587ac2562829)
 
+Figure 1: Inverting Op-Amp Circuit from Lab Instructions
+
 2. Next, we created a moderate gain op-amp circuit as shown below in the figure below and set the function generator to 100mV and 2kHz. 
 
 ![image](https://github.com/user-attachments/assets/3bda8540-45b3-48fe-9960-d5fbcb392809)
 
+Figure 2: Moderate Gain Op Amp Circuit from lab instructions. 
+
+![image](https://github.com/user-attachments/assets/eb1a62ac-6339-464a-9933-10c6e5457519)
+
+Figure 3:Moderate Gain Op Amp Circuit Setup
+
 3. Next, we created a high-gain op-amp circuit as shown below and set the function generator to 10mV and 2kHz.
 
 ![image](https://github.com/user-attachments/assets/54054544-c0a1-42f4-b7c5-74cff4f346d0)
+
+Figure 4: High-gain op-amp circuit from lab instructions. 
+
+![image](https://github.com/user-attachments/assets/e0c4da9a-f815-4a83-afb6-bd4131dc24eb)
+
+Figure 5: High gain op amp circuit setup. 
+
 
 **Part 2- Op Amps and Frequency Response**
 
@@ -37,12 +52,19 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 ![image](https://github.com/user-attachments/assets/aa14099e-c2e9-4e81-8719-d2fc7276ddfb)
 
+Figure 6: Voltage Follower Circuit from lab instructions
+
 5. Next, we created an Integration Op-Amp Circuit as seen below.  
+
 ![image](https://github.com/user-attachments/assets/42bbbfcb-05c6-4bce-b636-ae3852605d91)
 
-6. Finally, we created a Differentiating Op-Amp Circuit as seen below. 
+Figure 7: Integration Op-amp circuit from lab instructions
+
+6. Finally, we created a Differentiating Op-Amp Circuit as seen below.
+ 
 ![image](https://github.com/user-attachments/assets/5f2161cb-104f-4947-8e25-52721b3e882d)
 
+Figure 8: Differentiating Op-Amp Circuit from lab instructions
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -51,7 +73,6 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 4. 2 DC Power Supplies
 
 # Test Procedures
-
 
 1. Measure the actual value of each resistor and capacitor by putting the DMM red and black wire on either side of the resistor on the Ohm or Farad settings as appropriate.
 
@@ -126,8 +147,10 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 4. The results obtained for step 1.4 of this lab are shown in the table below.
 
 **Inverting Op Amp Vin Vs. Vout Graph**
+
 ![image](https://github.com/user-attachments/assets/a525cfbd-1291-4032-99b5-b9c643a318d7)
 
+Graph 1: Inverting Op Amp Vin vs. Vout
 
 5. The results obtained for step 1.5 of this lab are shown in the table below.
 
@@ -138,6 +161,10 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 |Peak Amplitude of Yellow Line|0.52 V|
 |Gain|36.54 V|
 
+![image](https://github.com/user-attachments/assets/e53bfcc8-6532-47b7-b01e-c1598c027940)
+
+Figure 9: Moderate gain op amp oscilloscope readings. 
+
 6. The results obtained for step 1.6 of this lab are shown in the table below.
 
 **High Gain Op Amp Table**
@@ -146,6 +173,7 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 |Peak Amplitude of Blue Line |17.20 V|
 |Peak Amplitude of Yellow Line|0.02 V|
 |Gain|860 V|
+
 
 **Part 2- Op Amps and Frequency Response**
 
@@ -156,6 +184,7 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 
 8. The results obtained for step 1.8 of this lab, Part 2- Step 1: Collect Vo vs. Vi data of a Voltage Follower Op Amp Circuit, were not able to be completed as Dr. Sanabria and our group could not figure out what was wrong with the circuit and could not get results.
+![image](https://github.com/user-attachments/assets/de7e18ca-8bb7-4e1c-90bc-52dde99e74cf)
 
 
 # Discussion
