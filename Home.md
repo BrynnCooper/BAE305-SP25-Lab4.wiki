@@ -17,31 +17,29 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 # Assembly Procedures
 
-1. Measure the actual value of each resistor and capacitor by putting the DMM red and black wire on either side of the resistor on the Ohm or Farad settings as appropriate.
-
 **Part 1- Limits of Op-Amps**
 
-2. Create an inverting op-amp circuit as shown below in Figure 2.
+1. Create an inverting op-amp circuit as shown below in Figure 2.
 ![image](https://github.com/user-attachments/assets/883e1c83-4876-4ff3-9e97-587ac2562829)
 
-3. Create a moderate gain op-amp circuit as shown below in Figure 3. Set the function generator to 100mV and 2kHz and connect it to Vi. 
+2. Create a moderate gain op-amp circuit as shown below in Figure 3. Set the function generator to 100mV and 2kHz and connect it to Vi. 
 
 ![image](https://github.com/user-attachments/assets/3bda8540-45b3-48fe-9960-d5fbcb392809)
 
-4. Create a high-gain op-amp circuit as shown below in Figure 4. Set the function generator to 10mV and 2kHz.
+3. Create a high-gain op-amp circuit as shown below in Figure 4. Set the function generator to 10mV and 2kHz.
 
 ![image](https://github.com/user-attachments/assets/54054544-c0a1-42f4-b7c5-74cff4f346d0)
 
 **Part 2- Op Amps and Frequency Response**
 
-5. Create a Voltage Follower Op-Amp Circuit as seen below in Figure 5. Set the function generator to 1V amplitude and 2 kHz frequency.
+4. Create a Voltage Follower Op-Amp Circuit as seen below in Figure 5. Set the function generator to 1V amplitude and 2 kHz frequency.
 
 ![image](https://github.com/user-attachments/assets/aa14099e-c2e9-4e81-8719-d2fc7276ddfb)
 
-6. Create an Integration Op-Amp Circuit as seen below in Figure 6. 
+5. Create an Integration Op-Amp Circuit as seen below in Figure 6. 
 ![image](https://github.com/user-attachments/assets/42bbbfcb-05c6-4bce-b636-ae3852605d91)
 
-7. Create a Differentiating Op-Amp Circuit as seen below in Figure 7. 
+6. Create a Differentiating Op-Amp Circuit as seen below in Figure 7. 
 ![image](https://github.com/user-attachments/assets/5f2161cb-104f-4947-8e25-52721b3e882d)
 
 
@@ -52,9 +50,10 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 4. 2 DC Power Supplies
 
 # Test Procedures
-This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
-* To measure the equivalent resistance we placed the DMM in terminal X of R1 and terminal X on R3.
-* To measure the capacitance of the capacitor we used the DMM in mode X.
+
+1. Measure the actual value of each resistor and capacitor by putting the DMM red and black wire on either side of the resistor on the Ohm or Farad settings as appropriate.
+
+2. 
 
 
 # Test Results
@@ -142,23 +141,21 @@ Theoretical Gain is equal to Vo / Vi or R2/R1 in our case. The theoretical gain 
 
 **b. Comment on the limits of op-amp circuits with respect to maximum output voltage.**
 
-Since the resistor is 1.5 M, it's very inaccurate on the o-scope and therefore gives off an inaccurate answer. This explains why the theoretical gain didn't match the actual gain with the higher resistor.
+Since the resistor is 1.5 M, it's very inaccurate on the o-scope and therefore gives off an inaccurate answer. This explains why the theoretical gain didn't match the actual gain with the higher resistor. This is because the output voltage can never exceed the positive voltage supply rail.
 
 **c. Are the LM741 op amps symmetric i.e. does the positive voltage performance equal the negative voltage performance?**
 
-Yes, the op-amps are symmetric. The positive voltage is equal to the negative voltage performance with the inverting and non-inverting.
+Yes, the op-amps are symmetric. The positive voltage is equal to the negative voltage performance with the inverting and non-inverting. This is because the op-amp has matching transistors for both the positive and negative voltages.
 
 **Part 2- Op Amps and Frequency Response**
 
 **c. Did the integrating and differentiating circuits perform the mathematical operations expected?  Explain.**
 
-The integrating circuit did not work but the differentiating one did. We know that the differentiating one worked because certain functions' derivatives were shown on the o-scope. For example, when the o-scope line was a triangle, the other line was a square which is the derivative. In the same fashion, when the line was a square the derivative was an impulse function, and when the line was a sine graph, the derivative was cosine.
+The integrating circuit did not work but the differentiating one did for our group. We know that the differentiating one worked because certain functions' derivatives were shown on the o-scope. For example, when the o-scope line was a triangle, the other line was a square which is the derivative. In the same fashion, when the line was a square the derivative was an impulse function, and when the line was a sine graph, the derivative was cosine.
 
 
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean? Think about the lab exercises and make any interesting observation or analysis in this section too. Show that you learned something in this lab.
+One design decision that had an impact on the results was to measure the actual values of the resistors. Even though this is a simple and often overlooked task, we found the actual resistor values were slightly different from the projected values, and this led to different values in the theoretical vs. measured gains. In this lab, we also encountered difficulties in getting the Integrating Op Amp Circuit to work, which highlights just how many factors need to be checked to make a working circuit, and that just one small error can cause the whole circuit to be faulty.
 
 # Conclusion
-Summarize what your aim was, what you did and what were the most important results. If you have any ideas or feedback about the lab you can propose them here (no complaints).
 
-In summary, we measured the resistance using the DMM we found out that most of the resistors fell within the tolerance.
-We also used a sensor and an Arduino controller to read a physical value. The error was acceptable/ too large. I think the resistance and capacitance measurements were long and repetitive, a better use of this time would have been to use the mathematical options of the oscilloscope.
+In summary, we analyzed the behavior of op-amps in a variety of different circuit configurations such as inverting amplifiers, voltage followers, and frequency response circuits. One result we found was that the op-amp had limitations at high gain settings, leading to lower-than-expected output voltages. Another result we found was that a differentiating op-amp was that the output waveform was the derivative of the input waveform.
