@@ -51,10 +51,36 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 # Test Procedures
 
+
 1. Measure the actual value of each resistor and capacitor by putting the DMM red and black wire on either side of the resistor on the Ohm or Farad settings as appropriate.
 
-2. 
+**Part 1: Limits of Op Amps**
 
+**Inverting Op Amp Circuit**
+
+2. Next, we measured the Vo vs. Vi values. We adjusted the potentiometer to change the input voltage to -15V, -14V, -12V, -5V, 0V, 5V, 12V, 14V, and 15V and measured the corresponding output voltage. We measured the input voltage by attaching the red wire of the DMM to the lead of the resistor closest to the potentiometer and the black wire to ground. We measured the output voltage by attaching the red wire of the DMM to the lead of the resistor closest to the inverting amplifier and the black wire to ground. 
+
+**Moderate Gain Op Amp Circuit**
+
+3. Next, we used the function generator and oscilloscope to plot Vi and Vo of our second circuit. We set the function generator to 100mV and 2kHz and attached the two wires from the function generator to Vin of the circuit and ground to supply power to the circuit. Next, we attached the wires of the oscilloscope to Vin and Vout so we could graph them. To attach the oscilloscope to Vi, we attached the first wire to the lead of the 1k resistor that was connected to power (the function generator). To attach the oscilloscope to Vo, we attached it to the lead of the 1.5M resistor that was closest to the op amp. 
+
+**High Gain Op Amp Circuit**
+
+4. Next, we set the function generator to 10mV and 2kHz and set up the function generator and oscilloscope the same way as the step above to measure Vin and Vout of the high gain op amp circuit. 
+
+**Part 2 - Op Amps and Frequency Response** 
+
+**Voltage Follower Op Amp Circuit**
+
+5. Next, we measured Vo and Vin of the voltage follower circuit that we assembled. We set up the function generator and the oscilloscope the same way and set the function generator to 1V and 2kHz. We attached the first wire of the oscilloscope to Vi, which was between the function generator wire and the 68k resistor. We attached the second wire to Vo, which was next to the voltage follower wire. 
+
+**Integration Op Amp Circuit**
+
+6. Next, we set the function generator to 1V and 4kHz and tried to measure Vo and Vi of the integration op amp circuit. We attached the first oscilloscope wire to the lead of the 22k resistor closest to power to measure Vin. We attached the second oscilloscope wire to the row where the 220k resistor, capacitor, and op amp were attached to measure Vout. Unfortunately, we couldn't get the measurements on the oscilloscope to look the right way, even though we tried many times and had Dr. Jarro check our circuit. 
+
+**Differentiating Op Amp Circuit**
+
+7. Finally, we set the function generator to 1kHz and 2V and tried to measure Vi and Vo of the final circuit. We attached the first wire of the oscilloscope to the lead of the capacitor closest to the power to measure Vi. We attached the second wire of the oscilloscope to the second lead of the 4.7k resistor to measure Vo. Unfortunately, we were also not able to get the right results from measuring this circuit. 
 
 # Test Results
 
