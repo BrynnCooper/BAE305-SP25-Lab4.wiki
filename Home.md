@@ -7,7 +7,7 @@ Elizabeth’s and Brynn's Lab 4 Report
 
 # Summary
 
-The goal of this lab is to learn how to use operational amplifiers and construct basic amplifiers and signal conditioning circuits. We built inverting amplifying circuits, low moderate, high gain circuits, and a voltage following by measuring the characteristics of circuits. Finally, we created a repository in github to store the lab reports. This report is stored in this repository as a wiki.
+The goal of this lab is to learn how to use operational amplifiers and construct basic amplifiers and signal conditioning circuits. We built inverting amplifying circuits, low moderate, high gain circuits, and a voltage following by measuring the characteristics of circuits. 
 
 # Materials
 1. 9 Resistors
@@ -19,27 +19,28 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 **Part 1- Limits of Op-Amps**
 
-1. Create an inverting op-amp circuit as shown below in Figure 2.
+1. First, we created an inverting op-amp circuit, as shown in the figure below. 
+
 ![image](https://github.com/user-attachments/assets/883e1c83-4876-4ff3-9e97-587ac2562829)
 
-2. Create a moderate gain op-amp circuit as shown below in Figure 3. Set the function generator to 100mV and 2kHz and connect it to Vi. 
+2. Next, we created a moderate gain op-amp circuit as shown below in the figure below and set the function generator to 100mV and 2kHz. 
 
 ![image](https://github.com/user-attachments/assets/3bda8540-45b3-48fe-9960-d5fbcb392809)
 
-3. Create a high-gain op-amp circuit as shown below in Figure 4. Set the function generator to 10mV and 2kHz.
+3. Next, we created a high-gain op-amp circuit as shown below and set the function generator to 10mV and 2kHz.
 
 ![image](https://github.com/user-attachments/assets/54054544-c0a1-42f4-b7c5-74cff4f346d0)
 
 **Part 2- Op Amps and Frequency Response**
 
-4. Create a Voltage Follower Op-Amp Circuit as seen below in Figure 5. Set the function generator to 1V amplitude and 2 kHz frequency.
+4. Next, we created a Voltage Follower Op-Amp Circuit as seen below and set the function generator to 1V amplitude and 2 kHz frequency.
 
 ![image](https://github.com/user-attachments/assets/aa14099e-c2e9-4e81-8719-d2fc7276ddfb)
 
-5. Create an Integration Op-Amp Circuit as seen below in Figure 6. 
+5. Next, we created an Integration Op-Amp Circuit as seen below.  
 ![image](https://github.com/user-attachments/assets/42bbbfcb-05c6-4bce-b636-ae3852605d91)
 
-6. Create a Differentiating Op-Amp Circuit as seen below in Figure 7. 
+6. Finally, we created a Differentiating Op-Amp Circuit as seen below. 
 ![image](https://github.com/user-attachments/assets/5f2161cb-104f-4947-8e25-52721b3e882d)
 
 
