@@ -183,7 +183,7 @@ Figure 9: Moderate gain op amp oscilloscope readings.
 
 
 
-8. The results obtained for step 1.8 of this lab, Part 2- Step 1: Collect Vo vs. Vi data of a Voltage Follower Op Amp Circuit, were not able to be completed as Dr. Sanabria and our group could not figure out what was wrong with the circuit and could not get results.
+8. The results obtained for step 1.8 of this lab, Part 2- Step 1: Collect Vo vs. Vi data of a Voltage Follower Op Amp Circuit, were not able to be completed as Dr. Jarro and our group could not figure out what was wrong with the circuit and could not get results.
 ![image](https://github.com/user-attachments/assets/de7e18ca-8bb7-4e1c-90bc-52dde99e74cf)
 
 
