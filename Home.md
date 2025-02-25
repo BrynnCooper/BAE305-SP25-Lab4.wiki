@@ -25,6 +25,8 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 Figure 1: Inverting Op-Amp Circuit from Lab Instructions
 
+![image](https://github.com/user-attachments/assets/8c2cfa29-7e1c-465e-b89d-3a4f92895d6f)
+
 2. Next, we created a moderate gain op-amp circuit as shown below in the figure below and set the function generator to 100mV and 2kHz. 
 
 ![image](https://github.com/user-attachments/assets/3bda8540-45b3-48fe-9960-d5fbcb392809)
@@ -53,6 +55,9 @@ Figure 5: High gain op amp circuit setup.
 ![image](https://github.com/user-attachments/assets/aa14099e-c2e9-4e81-8719-d2fc7276ddfb)
 
 Figure 6: Voltage Follower Circuit from lab instructions
+
+![image](https://github.com/user-attachments/assets/cfb71966-9e4f-4291-aec0-714074564ae8)
+
 
 5. Next, we created an Integration Op-Amp Circuit as seen below.  
 
@@ -174,24 +179,43 @@ Figure 9: Moderate gain op amp oscilloscope readings.
 |Peak Amplitude of Yellow Line|0.02 V|
 |Gain|860 V|
 
+![image](https://github.com/user-attachments/assets/9f540477-13b2-4012-98d5-0e1dfb548313)
+
+Figure 10: High gain op amp oscilloscope readings. 
 
 **Part 2- Op Amps and Frequency Response**
 
 7. The results obtained for step 1.7 of this lab are shown in the table below.
 
 **Voltage Follower Op Amp Vo vs. Vi Table**
+|Amplitude of Vi (V)|Amplitude of Vo (V) |Frequency (kHz)|
+|----------|----------|----------|
+| 3.920 | 3.740 | 57 |
 
+* Note: We could not get more data as something was wrong with our o-scope and Dr. Jarro and our group could not figure out what was wrong. However, we can assume that Vo and Vi would equal around the same voltage as you increase the frequency of the function generator. Below is a picture of our o-scope readings.
 
+![image](https://github.com/user-attachments/assets/36388bd8-02e2-4d16-85c8-ebe29b487c9b)
 
-8. The results obtained for step 1.8 of this lab, Part 2- Step 1: Collect Vo vs. Vi data of a Voltage Follower Op Amp Circuit, were not able to be completed as Dr. Jarro and our group could not figure out what was wrong with the circuit and could not get results.
+Figure 11: Voltage Follower O-scope Readings
 
-9. Dr. Jarro and our group were not able to figure out what was wrong with our circuit for steps 2 and 3 of part 2 of the lab. The figure below shows an example of what the oscilloscope was displaying. 
+8. The results obtained for step 1.8 of this lab, Part 2- Step 2: Construct an integrating op amp circuit, were not able to be completed as Dr. Jarro and our group could not figure out what was wrong with the circuit and could not get results.
 
 ![image](https://github.com/user-attachments/assets/de7e18ca-8bb7-4e1c-90bc-52dde99e74cf)
 
-Figure 10: Oscilloscope output 
+Figure 12: Oscilloscope output 
 
+9. The results obtained for step 1.9 of this lab are shown in the table below.
 
+**Differentiating Op Amp Circuit**
+|Input Waveform|Output Waveform |
+|----------|----------|
+| Sine| Cosine |
+| Square | Impulse Function |
+| Triangle | Square |
+
+![image](https://github.com/user-attachments/assets/ef8fd343-d7c5-410a-9938-20d84d1a0f4a)
+
+Figure 13: Differentiating O-scope Readings for a Square Input Waveform
 
 # Discussion
 
