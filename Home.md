@@ -19,7 +19,9 @@ The goal of this lab is to learn how to use operational amplifiers and construct
 
 **Part 1- Limits of Op-Amps**
 
-1. First, we created an inverting op-amp circuit, as shown in the figure below. 
+**Circuit 1: Inverting Op Amp Circuit**
+
+1. First, we created an inverting op-amp circuit, as shown in the figure below. To create this circuit, we attached the op amp in series with the 68k resistor and the potentiometer. We also put the other 68k resistor in parallel with the op amp. Next, we connected the leads of the potentiometer and the ends of the op amp to both 15V and -15V from the two power supplies. The Op Amp was also connected to ground. 
 
 ![image](https://github.com/user-attachments/assets/883e1c83-4876-4ff3-9e97-587ac2562829)
 
@@ -27,49 +29,62 @@ Figure 1: Inverting Op-Amp Circuit from Lab Instructions
 
 ![image](https://github.com/user-attachments/assets/8c2cfa29-7e1c-465e-b89d-3a4f92895d6f)
 
-2. Next, we created a moderate gain op-amp circuit as shown below in the figure below and set the function generator to 100mV and 2kHz. 
+Figure 2: Our Inverting Op Amp Circuit
+
+**Circuit 2: Moderate Gain Op Amp Circuit**
+
+2. Next, we created a moderate gain op-amp circuit as shown below in the figure below and set the function generator to 100mV and 2kHz. To create this circuit, we put the op amp in series with the 8.2k resistor. We also put a 330k resistor in parallel with the op amp and attached both ends of the op amp to the -15V and 15V power supply’s. The Op Amp was also connected to ground. 
 
 ![image](https://github.com/user-attachments/assets/3bda8540-45b3-48fe-9960-d5fbcb392809)
 
-Figure 2: Moderate Gain Op Amp Circuit from lab instructions. 
+Figure 3: Moderate Gain Op Amp Circuit from lab instructions. 
 
 ![image](https://github.com/user-attachments/assets/eb1a62ac-6339-464a-9933-10c6e5457519)
 
-Figure 3:Moderate Gain Op Amp Circuit Setup
+Figure 4: Our Moderate Gain Op Amp Circuit Setup
 
-3. Next, we created a high-gain op-amp circuit as shown below and set the function generator to 10mV and 2kHz.
+**Circuit 3: High Gain Op Amp Circuit**
+
+3. Next, we created a high-gain op-amp circuit as shown below and set the function generator to 10mV and 2kHz. We constructed this circuit the same way as the one above, but the 330 ohm resistor was replaced by a 1.5M resistor, and the 8.2k resistor was replaced by a 1k resistor. 
 
 ![image](https://github.com/user-attachments/assets/54054544-c0a1-42f4-b7c5-74cff4f346d0)
 
-Figure 4: High-gain op-amp circuit from lab instructions. 
+Figure 5: High-gain op-amp circuit from lab instructions. 
 
 ![image](https://github.com/user-attachments/assets/e0c4da9a-f815-4a83-afb6-bd4131dc24eb)
 
-Figure 5: High gain op amp circuit setup. 
+Figure 6: High gain op amp circuit setup. 
 
 
 **Part 2- Op Amps and Frequency Response**
 
-4. Next, we created a Voltage Follower Op-Amp Circuit as seen below and set the function generator to 1V amplitude and 2 kHz frequency.
+**Circuit 4: Voltage Follower Op Amp**
+
+4. Next, we created a Voltage Follower Op-Amp Circuit as seen below and set the function generator to 1V amplitude and 2 kHz frequency. To create this circuit, we put the op amp in series with a 68k resistor and attached the ends of the op amp to 15V and -15V. We added a wire that looped from the negative terminal of the op amp to the terminal where we measured Vout to create the loop. 
 
 ![image](https://github.com/user-attachments/assets/aa14099e-c2e9-4e81-8719-d2fc7276ddfb)
 
-Figure 6: Voltage Follower Circuit from lab instructions
+Figure 7: Voltage Follower Circuit from lab instructions
 
 ![image](https://github.com/user-attachments/assets/cfb71966-9e4f-4291-aec0-714074564ae8)
 
+Figure 8: Our Voltage Follower Circuit
 
-5. Next, we created an Integration Op-Amp Circuit as seen below.  
+**Circuit 5: Integration Op Amp Circuit**
+
+5. Next, we created an Integration Op-Amp Circuit as seen below. To create this circuit, we put the op amp in series with the 22k resistor and attached its ends to 15V and -15V. Then, we put the 1nF capacitor and the 220k resistor in parallel with the op amp. The positive terminal of the op amp was connected to ground. 
 
 ![image](https://github.com/user-attachments/assets/42bbbfcb-05c6-4bce-b636-ae3852605d91)
 
-Figure 7: Integration Op-amp circuit from lab instructions
+Figure 9: Integration Op-amp circuit from lab instructions
 
-6. Finally, we created a Differentiating Op-Amp Circuit as seen below.
+**Circuit 6: Differentiating Op Amp Circuit**
+
+6. Finally, we created a Differentiating Op-Amp Circuit as seen below. We assembled this circuit the same way as circuits 2 and 3, but we put a 4.7k resistor in parallel and a 100nF capacitor in series with the op amp. 
  
 ![image](https://github.com/user-attachments/assets/5f2161cb-104f-4947-8e25-52721b3e882d)
 
-Figure 8: Differentiating Op-Amp Circuit from lab instructions
+Figure 10: Differentiating Op-Amp Circuit from lab instructions
 
 # Test Equipment
 1. Fluke 87 V DMM
@@ -111,8 +126,6 @@ Figure 8: Differentiating Op-Amp Circuit from lab instructions
 
 # Test Results
 
-1. The results obtained for step 1.1 of this lab are shown in the table below.
-
 **Resistor Values Table**
 |Expected Value (&Omega;)|Measured Value (&Omega;)|Within Tolerance|
 |----------|----------|----------|
@@ -126,7 +139,6 @@ Figure 8: Differentiating Op-Amp Circuit from lab instructions
 |330K|327.2K|Yes|
 |1.5M|1.502M|Yes|
   
-2. The results obtained for step 1.2 of this lab are shown in the table below.
 
 **Capacitor Values Table**
 |Expected Value (nF)|Measured Value (nF)|Within Tolerance|
@@ -134,7 +146,9 @@ Figure 8: Differentiating Op-Amp Circuit from lab instructions
 |1|0.98|Yes|
 |100|95.8|Yes|
 
-3. The results obtained for step 1.3 of this lab are shown in the table below.
+**Part 1 - Limits of Op Amps**
+
+**Circuit 1: Inverting Op Amp Circuit**
 
 **Inverting Op Amp Vin Vs. Vout Table**
 |Vin (V)|Vout (V)|
@@ -149,15 +163,13 @@ Figure 8: Differentiating Op-Amp Circuit from lab instructions
 |14|-12.91|
 |15|-12.92|
 
-4. The results obtained for step 1.4 of this lab are shown in the table below.
-
 **Inverting Op Amp Vin Vs. Vout Graph**
 
 ![image](https://github.com/user-attachments/assets/a525cfbd-1291-4032-99b5-b9c643a318d7)
 
 Graph 1: Inverting Op Amp Vin vs. Vout
 
-5. The results obtained for step 1.5 of this lab are shown in the table below.
+**Circuit 2: Moderate Gain Op Amp**
 
 **Moderate Gain Op Amp Table**
 |Measurement|Voltage (V)|
@@ -170,7 +182,7 @@ Graph 1: Inverting Op Amp Vin vs. Vout
 
 Figure 9: Moderate gain op amp oscilloscope readings. 
 
-6. The results obtained for step 1.6 of this lab are shown in the table below.
+**Circuit 3: High Gain Op Amp**
 
 **High Gain Op Amp Table**
 |Measurement|Voltage (V)|
@@ -185,7 +197,7 @@ Figure 10: High gain op amp oscilloscope readings.
 
 **Part 2- Op Amps and Frequency Response**
 
-7. The results obtained for step 1.7 of this lab are shown in the table below.
+**Circuit 4: Voltage Follower Op Amp**
 
 **Voltage Follower Op Amp Vo vs. Vi Table**
 |Amplitude of Vi (V)|Amplitude of Vo (V) |Frequency (kHz)|
@@ -197,6 +209,8 @@ Figure 10: High gain op amp oscilloscope readings.
 ![image](https://github.com/user-attachments/assets/36388bd8-02e2-4d16-85c8-ebe29b487c9b)
 
 Figure 11: Voltage Follower O-scope Readings
+
+**Circuits 5 and 6: Integrating Op Amp and Differentiating Op Amp**
 
 8. The results obtained for step 1.8 of this lab, Part 2- Step 2: Construct an integrating op amp circuit, were not able to be completed as Dr. Jarro and our group could not figure out what was wrong with the circuit and could not get results.
 
