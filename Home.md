@@ -180,7 +180,7 @@ Graph 1: Inverting Op Amp Vin vs. Vout
 
 ![image](https://github.com/user-attachments/assets/e53bfcc8-6532-47b7-b01e-c1598c027940)
 
-Figure 9: Moderate gain op amp oscilloscope readings. 
+Figure 11: Moderate gain op amp oscilloscope readings. 
 
 **Circuit 3: High Gain Op Amp**
 
@@ -193,7 +193,7 @@ Figure 9: Moderate gain op amp oscilloscope readings.
 
 ![image](https://github.com/user-attachments/assets/9f540477-13b2-4012-98d5-0e1dfb548313)
 
-Figure 10: High gain op amp oscilloscope readings. 
+Figure 12: High gain op amp oscilloscope readings. 
 
 **Part 2- Op Amps and Frequency Response**
 
@@ -208,7 +208,7 @@ Figure 10: High gain op amp oscilloscope readings.
 
 ![image](https://github.com/user-attachments/assets/36388bd8-02e2-4d16-85c8-ebe29b487c9b)
 
-Figure 11: Voltage Follower O-scope Readings
+Figure 13: Voltage Follower O-scope Readings
 
 **Circuits 5 and 6: Integrating Op Amp and Differentiating Op Amp**
 
@@ -216,7 +216,7 @@ Figure 11: Voltage Follower O-scope Readings
 
 ![image](https://github.com/user-attachments/assets/de7e18ca-8bb7-4e1c-90bc-52dde99e74cf)
 
-Figure 12: Oscilloscope output 
+Figure 14: Oscilloscope output 
 
 9. The results obtained for step 1.9 of this lab are shown in the table below.
 
@@ -229,7 +229,7 @@ Figure 12: Oscilloscope output
 
 ![image](https://github.com/user-attachments/assets/ef8fd343-d7c5-410a-9938-20d84d1a0f4a)
 
-Figure 13: Differentiating O-scope Readings for a Square Input Waveform
+Figure 15: Differentiating O-scope Readings for a Square Input Waveform
 
 # Discussion
 
